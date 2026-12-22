@@ -1,0 +1,689 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:31:27,894 [    INFO] Validating 660 files
+2026-12-22 14:31:28,120 [ WARNING] No BIDS reference root provided.
+2026-12-22 14:31:28,120 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-22 14:31:28,168 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-22 14:31:28,169 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-22 14:31:29,192 [    INFO] [1/660] participants.tsv: 1 issue
+2026-12-22 14:31:29,249 [    INFO] [2/660] README: OK
+2026-12-22 14:31:29,310 [    INFO] [3/660] samples.tsv: OK
+2026-12-22 14:31:29,372 [    INFO] [4/660] participants.json: 1 issue
+2026-12-22 14:31:29,435 [    INFO] [5/660] dataset_description.json: 2585 issues
+2026-12-22 14:31:29,499 [    INFO] [6/660] samples.json: 1 issue
+2026-12-22 14:31:29,560 [    INFO] [7/660] CHANGES: OK
+2026-12-22 14:31:29,623 [    INFO] [8/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:29,685 [    INFO] [9/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:29,744 [    INFO] [10/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:29,806 [    INFO] [11/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:29,865 [    INFO] [12/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:29,927 [    INFO] [13/660] sub-nyuMouse13/micr/sub-nyuMouse13_TEM.json: 2 issues
+2026-12-22 14:31:29,989 [    INFO] [14/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:30,048 [    INFO] [15/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:30,109 [    INFO] [16/660] sub-nyuMouse13/micr/sub-nyuMouse13_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:30,172 [    INFO] [17/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:30,235 [    INFO] [18/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:30,298 [    INFO] [19/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:30,362 [    INFO] [20/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:30,424 [    INFO] [21/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:30,489 [    INFO] [22/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:30,552 [    INFO] [23/660] sub-nyuMouse09/micr/sub-nyuMouse09_TEM.json: 2 issues
+2026-12-22 14:31:30,618 [    INFO] [24/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:30,681 [    INFO] [25/660] sub-nyuMouse09/micr/sub-nyuMouse09_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:30,745 [    INFO] [26/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:30,807 [    INFO] [27/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:30,866 [    INFO] [28/660] sub-nyuMouse07/micr/sub-nyuMouse07_TEM.json: 2 issues
+2026-12-22 14:31:30,927 [    INFO] [29/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:30,988 [    INFO] [30/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:31,050 [    INFO] [31/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:31,112 [    INFO] [32/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:31,174 [    INFO] [33/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:31,238 [    INFO] [34/660] sub-nyuMouse07/micr/sub-nyuMouse07_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:31,303 [    INFO] [35/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:31,365 [    INFO] [36/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:31,425 [    INFO] [37/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:31,488 [    INFO] [38/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:31,552 [    INFO] [39/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:31,615 [    INFO] [40/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:31,678 [    INFO] [41/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:31,739 [    INFO] [42/660] sub-nyuMouse32/micr/sub-nyuMouse32_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:31,799 [    INFO] [43/660] sub-nyuMouse32/micr/sub-nyuMouse32_TEM.json: 2 issues
+2026-12-22 14:31:31,865 [    INFO] [44/660] sub-nyuMouse34/micr/sub-nyuMouse34_TEM.json: 2 issues
+2026-12-22 14:31:31,928 [    INFO] [45/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:31,992 [    INFO] [46/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:32,055 [    INFO] [47/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:32,119 [    INFO] [48/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:32,182 [    INFO] [49/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:32,243 [    INFO] [50/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:32,307 [    INFO] [51/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:32,383 [    INFO] [52/660] sub-nyuMouse34/micr/sub-nyuMouse34_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:32,447 [    INFO] [53/660] derivatives/labels/dataset_description.json: OK
+2026-12-22 14:31:32,517 [    INFO] [54/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:32,582 [    INFO] [55/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:32,643 [    INFO] [56/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:32,702 [    INFO] [57/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:32,762 [    INFO] [58/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:32,823 [    INFO] [59/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:32,884 [    INFO] [60/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:32,945 [    INFO] [61/660] sub-nyuMouse27/micr/sub-nyuMouse27_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:33,006 [    INFO] [62/660] sub-nyuMouse27/micr/sub-nyuMouse27_TEM.json: 2 issues
+2026-12-22 14:31:33,068 [    INFO] [63/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:33,131 [    INFO] [64/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:33,197 [    INFO] [65/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:33,260 [    INFO] [66/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:33,322 [    INFO] [67/660] sub-nyuMouse35/micr/sub-nyuMouse35_TEM.json: 2 issues
+2026-12-22 14:31:33,383 [    INFO] [68/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:33,446 [    INFO] [69/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:33,506 [    INFO] [70/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:33,566 [    INFO] [71/660] sub-nyuMouse35/micr/sub-nyuMouse35_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:33,629 [    INFO] [72/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:33,689 [    INFO] [73/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:33,748 [    INFO] [74/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:33,809 [    INFO] [75/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:33,869 [    INFO] [76/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:33,929 [    INFO] [77/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:33,990 [    INFO] [78/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:34,048 [    INFO] [79/660] sub-nyuMouse36/micr/sub-nyuMouse36_TEM.json: 2 issues
+2026-12-22 14:31:34,108 [    INFO] [80/660] sub-nyuMouse36/micr/sub-nyuMouse36_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:34,167 [    INFO] [81/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:34,228 [    INFO] [82/660] sub-nyuMouse15/micr/sub-nyuMouse15_TEM.json: 2 issues
+2026-12-22 14:31:34,286 [    INFO] [83/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:34,347 [    INFO] [84/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:34,408 [    INFO] [85/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:34,469 [    INFO] [86/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:34,532 [    INFO] [87/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:34,594 [    INFO] [88/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:34,656 [    INFO] [89/660] sub-nyuMouse15/micr/sub-nyuMouse15_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:34,721 [    INFO] [90/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:34,783 [    INFO] [91/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:34,845 [    INFO] [92/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:34,907 [    INFO] [93/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:34,969 [    INFO] [94/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:35,033 [    INFO] [95/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:35,097 [    INFO] [96/660] sub-nyuMouse31/micr/sub-nyuMouse31_TEM.json: 2 issues
+2026-12-22 14:31:35,157 [    INFO] [97/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:35,220 [    INFO] [98/660] sub-nyuMouse31/micr/sub-nyuMouse31_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:35,282 [    INFO] [99/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:35,341 [    INFO] [100/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:35,401 [    INFO] [101/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:35,459 [    INFO] [102/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:35,520 [    INFO] [103/660] sub-nyuMouse11/micr/sub-nyuMouse11_TEM.json: 2 issues
+2026-12-22 14:31:35,581 [    INFO] [104/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:35,640 [    INFO] [105/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:35,701 [    INFO] [106/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:35,765 [    INFO] [107/660] sub-nyuMouse11/micr/sub-nyuMouse11_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:35,828 [    INFO] [108/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:35,890 [    INFO] [109/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:35,953 [    INFO] [110/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:36,015 [    INFO] [111/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:36,076 [    INFO] [112/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:36,138 [    INFO] [113/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:36,200 [    INFO] [114/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:36,264 [    INFO] [115/660] sub-nyuMouse29/micr/sub-nyuMouse29_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:36,323 [    INFO] [116/660] sub-nyuMouse29/micr/sub-nyuMouse29_TEM.json: 2 issues
+2026-12-22 14:31:36,387 [    INFO] [117/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:36,450 [    INFO] [118/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:36,511 [    INFO] [119/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:36,572 [    INFO] [120/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:36,633 [    INFO] [121/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:36,695 [    INFO] [122/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:36,755 [    INFO] [123/660] sub-nyuMouse30/micr/sub-nyuMouse30_TEM.json: 2 issues
+2026-12-22 14:31:36,815 [    INFO] [124/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:36,879 [    INFO] [125/660] sub-nyuMouse30/micr/sub-nyuMouse30_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:36,942 [    INFO] [126/660] sub-nyuMouse14/micr/sub-nyuMouse14_TEM.json: 2 issues
+2026-12-22 14:31:37,004 [    INFO] [127/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:37,065 [    INFO] [128/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:37,127 [    INFO] [129/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:37,189 [    INFO] [130/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:37,252 [    INFO] [131/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:37,314 [    INFO] [132/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:37,373 [    INFO] [133/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:37,432 [    INFO] [134/660] sub-nyuMouse14/micr/sub-nyuMouse14_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:37,493 [    INFO] [135/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:37,550 [    INFO] [136/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:37,609 [    INFO] [137/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:37,670 [    INFO] [138/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:37,727 [    INFO] [139/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:37,787 [    INFO] [140/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:37,847 [    INFO] [141/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:37,909 [    INFO] [142/660] sub-nyuMouse26/micr/sub-nyuMouse26_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:37,970 [    INFO] [143/660] sub-nyuMouse26/micr/sub-nyuMouse26_TEM.json: 2 issues
+2026-12-22 14:31:38,032 [    INFO] [144/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:38,092 [    INFO] [145/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:38,152 [    INFO] [146/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:38,211 [    INFO] [147/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:38,272 [    INFO] [148/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0010_TEM.png: 16 issues
+2026-12-22 14:31:38,332 [    INFO] [149/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0011_TEM.png: 16 issues
+2026-12-22 14:31:38,395 [    INFO] [150/660] sub-nyuMouse12/micr/sub-nyuMouse12_TEM.json: 2 issues
+2026-12-22 14:31:38,460 [    INFO] [151/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:38,522 [    INFO] [152/660] sub-nyuMouse12/micr/sub-nyuMouse12_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:38,592 [    INFO] [153/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:38,655 [    INFO] [154/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:38,718 [    INFO] [155/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:38,780 [    INFO] [156/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:38,841 [    INFO] [157/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:38,902 [    INFO] [158/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:38,965 [    INFO] [159/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:39,043 [    INFO] [160/660] sub-nyuMouse33/micr/sub-nyuMouse33_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:39,119 [    INFO] [161/660] sub-nyuMouse33/micr/sub-nyuMouse33_TEM.json: 2 issues
+2026-12-22 14:31:39,183 [    INFO] [162/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:39,246 [    INFO] [163/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0007_TEM.png: 16 issues
+2026-12-22 14:31:39,321 [    INFO] [164/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:39,390 [    INFO] [165/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:39,453 [    INFO] [166/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:39,514 [    INFO] [167/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:39,575 [    INFO] [168/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:39,636 [    INFO] [169/660] sub-nyuMouse10/micr/sub-nyuMouse10_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:39,697 [    INFO] [170/660] sub-nyuMouse10/micr/sub-nyuMouse10_TEM.json: 2 issues
+2026-12-22 14:31:39,763 [    INFO] [171/660] sub-nyuMouse25/micr/sub-nyuMouse25_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:39,824 [    INFO] [172/660] sub-nyuMouse25/micr/sub-nyuMouse25_TEM.json: 2 issues
+2026-12-22 14:31:39,887 [    INFO] [173/660] sub-nyuMouse25/micr/sub-nyuMouse25_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:39,951 [    INFO] [174/660] sub-nyuMouse25/micr/sub-nyuMouse25_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:40,014 [    INFO] [175/660] sub-nyuMouse25/micr/sub-nyuMouse25_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:40,076 [    INFO] [176/660] sub-nyuMouse25/micr/sub-nyuMouse25_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:40,137 [    INFO] [177/660] sub-nyuMouse25/micr/sub-nyuMouse25_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:40,201 [    INFO] [178/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0008_TEM.png: 16 issues
+2026-12-22 14:31:40,269 [    INFO] [179/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0003_TEM.png: 16 issues
+2026-12-22 14:31:40,331 [    INFO] [180/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0002_TEM.png: 16 issues
+2026-12-22 14:31:40,394 [    INFO] [181/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0006_TEM.png: 16 issues
+2026-12-22 14:31:40,457 [    INFO] [182/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0005_TEM.png: 16 issues
+2026-12-22 14:31:40,518 [    INFO] [183/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0009_TEM.png: 16 issues
+2026-12-22 14:31:40,581 [    INFO] [184/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0004_TEM.png: 16 issues
+2026-12-22 14:31:40,641 [    INFO] [185/660] sub-nyuMouse28/micr/sub-nyuMouse28_sample-0001_TEM.png: 16 issues
+2026-12-22 14:31:40,701 [    INFO] [186/660] sub-nyuMouse28/micr/sub-nyuMouse28_TEM.json: 2 issues
+2026-12-22 14:31:40,763 [    INFO] [187/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:40,825 [    INFO] [188/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:40,885 [    INFO] [189/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:40,945 [    INFO] [190/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:41,013 [    INFO] [191/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,081 [    INFO] [192/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:41,140 [    INFO] [193/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,201 [    INFO] [194/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:41,261 [    INFO] [195/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,323 [    INFO] [196/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:41,383 [    INFO] [197/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:41,445 [    INFO] [198/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,508 [    INFO] [199/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:41,574 [    INFO] [200/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,638 [    INFO] [201/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:41,707 [    INFO] [202/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,769 [    INFO] [203/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:41,829 [    INFO] [204/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:41,890 [    INFO] [205/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:41,951 [    INFO] [206/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:42,017 [    INFO] [207/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:42,077 [    INFO] [208/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,138 [    INFO] [209/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,200 [    INFO] [210/660] derivatives/labels/sub-nyuMouse13/micr/sub-nyuMouse13_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:42,263 [    INFO] [211/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,326 [    INFO] [212/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,388 [    INFO] [213/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:42,449 [    INFO] [214/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:42,508 [    INFO] [215/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,568 [    INFO] [216/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,629 [    INFO] [217/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:42,691 [    INFO] [218/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:42,754 [    INFO] [219/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,818 [    INFO] [220/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:42,881 [    INFO] [221/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:42,945 [    INFO] [222/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,022 [    INFO] [223/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:43,082 [    INFO] [224/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,142 [    INFO] [225/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,202 [    INFO] [226/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:43,261 [    INFO] [227/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,321 [    INFO] [228/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:43,380 [    INFO] [229/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,438 [    INFO] [230/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:43,496 [    INFO] [231/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:43,554 [    INFO] [232/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,613 [    INFO] [233/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:43,672 [    INFO] [234/660] derivatives/labels/sub-nyuMouse09/micr/sub-nyuMouse09_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:43,732 [    INFO] [235/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:43,791 [    INFO] [236/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,851 [    INFO] [237/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:43,910 [    INFO] [238/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:43,969 [    INFO] [239/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:44,028 [    INFO] [240/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:44,088 [    INFO] [241/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:44,149 [    INFO] [242/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:44,211 [    INFO] [243/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:44,272 [    INFO] [244/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:44,335 [    INFO] [245/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:44,397 [    INFO] [246/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:44,457 [    INFO] [247/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:44,518 [    INFO] [248/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:44,578 [    INFO] [249/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:44,637 [    INFO] [250/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:44,697 [    INFO] [251/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:44,755 [    INFO] [252/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:44,814 [    INFO] [253/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:44,871 [    INFO] [254/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:44,929 [    INFO] [255/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:44,989 [    INFO] [256/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:45,049 [    INFO] [257/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:45,108 [    INFO] [258/660] derivatives/labels/sub-nyuMouse07/micr/sub-nyuMouse07_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,168 [    INFO] [259/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,225 [    INFO] [260/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:45,283 [    INFO] [261/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,341 [    INFO] [262/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,400 [    INFO] [263/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,459 [    INFO] [264/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,521 [    INFO] [265/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,584 [    INFO] [266/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:45,644 [    INFO] [267/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,702 [    INFO] [268/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:45,761 [    INFO] [269/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:45,822 [    INFO] [270/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:45,884 [    INFO] [271/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:45,943 [    INFO] [272/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,001 [    INFO] [273/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,060 [    INFO] [274/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,118 [    INFO] [275/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,198 [    INFO] [276/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,266 [    INFO] [277/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,332 [    INFO] [278/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,393 [    INFO] [279/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,454 [    INFO] [280/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,516 [    INFO] [281/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,573 [    INFO] [282/660] derivatives/labels/sub-nyuMouse32/micr/sub-nyuMouse32_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,632 [    INFO] [283/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,689 [    INFO] [284/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,747 [    INFO] [285/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,807 [    INFO] [286/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,867 [    INFO] [287/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:46,926 [    INFO] [288/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:46,984 [    INFO] [289/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,041 [    INFO] [290/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:47,099 [    INFO] [291/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:47,159 [    INFO] [292/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,216 [    INFO] [293/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,275 [    INFO] [294/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:47,335 [    INFO] [295/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,392 [    INFO] [296/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:47,451 [    INFO] [297/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:47,509 [    INFO] [298/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:47,568 [    INFO] [299/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,633 [    INFO] [300/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:47,709 [    INFO] [301/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,771 [    INFO] [302/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:47,832 [    INFO] [303/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:47,894 [    INFO] [304/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:47,956 [    INFO] [305/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:48,015 [    INFO] [306/660] derivatives/labels/sub-nyuMouse34/micr/sub-nyuMouse34_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:48,075 [    INFO] [307/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:48,133 [    INFO] [308/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:48,194 [    INFO] [309/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:48,253 [    INFO] [310/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:48,313 [    INFO] [311/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:48,370 [    INFO] [312/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:48,430 [    INFO] [313/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:48,490 [    INFO] [314/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:48,554 [    INFO] [315/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:48,614 [    INFO] [316/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:48,674 [    INFO] [317/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:48,736 [    INFO] [318/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:48,798 [    INFO] [319/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:48,863 [    INFO] [320/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:48,925 [    INFO] [321/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:48,987 [    INFO] [322/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:49,049 [    INFO] [323/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,113 [    INFO] [324/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:49,177 [    INFO] [325/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,239 [    INFO] [326/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,305 [    INFO] [327/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:49,367 [    INFO] [328/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:49,428 [    INFO] [329/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:49,489 [    INFO] [330/660] derivatives/labels/sub-nyuMouse27/micr/sub-nyuMouse27_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,555 [    INFO] [331/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:49,620 [    INFO] [332/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,681 [    INFO] [333/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:49,744 [    INFO] [334/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:49,806 [    INFO] [335/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:49,868 [    INFO] [336/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,928 [    INFO] [337/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:49,991 [    INFO] [338/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:50,054 [    INFO] [339/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:50,117 [    INFO] [340/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:50,180 [    INFO] [341/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:50,240 [    INFO] [342/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:50,302 [    INFO] [343/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:50,362 [    INFO] [344/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:50,424 [    INFO] [345/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:50,489 [    INFO] [346/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:50,556 [    INFO] [347/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:50,619 [    INFO] [348/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:50,685 [    INFO] [349/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:50,757 [    INFO] [350/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:50,824 [    INFO] [351/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:50,889 [    INFO] [352/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:50,956 [    INFO] [353/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,022 [    INFO] [354/660] derivatives/labels/sub-nyuMouse35/micr/sub-nyuMouse35_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,087 [    INFO] [355/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:51,150 [    INFO] [356/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,214 [    INFO] [357/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:51,279 [    INFO] [358/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,340 [    INFO] [359/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:51,400 [    INFO] [360/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:51,464 [    INFO] [361/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,528 [    INFO] [362/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:51,591 [    INFO] [363/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:51,650 [    INFO] [364/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:51,711 [    INFO] [365/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,772 [    INFO] [366/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:51,834 [    INFO] [367/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:51,897 [    INFO] [368/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:51,959 [    INFO] [369/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:52,017 [    INFO] [370/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,075 [    INFO] [371/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:52,133 [    INFO] [372/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,191 [    INFO] [373/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:52,250 [    INFO] [374/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:52,310 [    INFO] [375/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,369 [    INFO] [376/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,430 [    INFO] [377/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:52,492 [    INFO] [378/660] derivatives/labels/sub-nyuMouse36/micr/sub-nyuMouse36_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,554 [    INFO] [379/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,613 [    INFO] [380/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,673 [    INFO] [381/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:52,733 [    INFO] [382/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,793 [    INFO] [383/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:52,852 [    INFO] [384/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:52,916 [    INFO] [385/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:52,979 [    INFO] [386/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:53,043 [    INFO] [387/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:53,107 [    INFO] [388/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:53,169 [    INFO] [389/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:53,233 [    INFO] [390/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:53,297 [    INFO] [391/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:53,363 [    INFO] [392/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:53,427 [    INFO] [393/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:53,492 [    INFO] [394/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:53,557 [    INFO] [395/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:53,625 [    INFO] [396/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:53,688 [    INFO] [397/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:53,751 [    INFO] [398/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:53,815 [    INFO] [399/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:53,879 [    INFO] [400/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:53,942 [    INFO] [401/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:54,006 [    INFO] [402/660] derivatives/labels/sub-nyuMouse15/micr/sub-nyuMouse15_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,076 [    INFO] [403/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:54,140 [    INFO] [404/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:54,206 [    INFO] [405/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,275 [    INFO] [406/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:54,338 [    INFO] [407/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:54,404 [    INFO] [408/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,464 [    INFO] [409/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,527 [    INFO] [410/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:54,590 [    INFO] [411/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,651 [    INFO] [412/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:54,713 [    INFO] [413/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,774 [    INFO] [414/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,832 [    INFO] [415/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:54,891 [    INFO] [416/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:54,952 [    INFO] [417/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,015 [    INFO] [418/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:55,080 [    INFO] [419/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:55,145 [    INFO] [420/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:55,211 [    INFO] [421/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,275 [    INFO] [422/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,342 [    INFO] [423/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,406 [    INFO] [424/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,470 [    INFO] [425/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:55,534 [    INFO] [426/660] derivatives/labels/sub-nyuMouse31/micr/sub-nyuMouse31_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:55,604 [    INFO] [427/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:55,668 [    INFO] [428/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,735 [    INFO] [429/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:55,803 [    INFO] [430/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:55,876 [    INFO] [431/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:55,947 [    INFO] [432/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:56,014 [    INFO] [433/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:56,079 [    INFO] [434/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:56,148 [    INFO] [435/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:56,219 [    INFO] [436/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:56,288 [    INFO] [437/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:56,358 [    INFO] [438/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:56,424 [    INFO] [439/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:56,491 [    INFO] [440/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:56,556 [    INFO] [441/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:56,622 [    INFO] [442/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:56,689 [    INFO] [443/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:56,754 [    INFO] [444/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:56,815 [    INFO] [445/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:56,901 [    INFO] [446/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:56,974 [    INFO] [447/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:57,035 [    INFO] [448/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:57,096 [    INFO] [449/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:57,160 [    INFO] [450/660] derivatives/labels/sub-nyuMouse11/micr/sub-nyuMouse11_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,223 [    INFO] [451/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:57,287 [    INFO] [452/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:57,349 [    INFO] [453/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,410 [    INFO] [454/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,474 [    INFO] [455/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:57,539 [    INFO] [456/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,603 [    INFO] [457/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,667 [    INFO] [458/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:57,729 [    INFO] [459/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,793 [    INFO] [460/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:57,856 [    INFO] [461/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:57,919 [    INFO] [462/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:57,979 [    INFO] [463/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:58,039 [    INFO] [464/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:58,099 [    INFO] [465/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,158 [    INFO] [466/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:58,219 [    INFO] [467/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:58,284 [    INFO] [468/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:58,350 [    INFO] [469/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,413 [    INFO] [470/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:58,473 [    INFO] [471/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:58,540 [    INFO] [472/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,605 [    INFO] [473/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:58,667 [    INFO] [474/660] derivatives/labels/sub-nyuMouse29/micr/sub-nyuMouse29_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,730 [    INFO] [475/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,793 [    INFO] [476/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:58,855 [    INFO] [477/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,918 [    INFO] [478/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:58,977 [    INFO] [479/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,040 [    INFO] [480/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,103 [    INFO] [481/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,165 [    INFO] [482/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:59,230 [    INFO] [483/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:59,289 [    INFO] [484/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,351 [    INFO] [485/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:59,413 [    INFO] [486/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:59,477 [    INFO] [487/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:59,538 [    INFO] [488/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,598 [    INFO] [489/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:31:59,662 [    INFO] [490/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,726 [    INFO] [491/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,792 [    INFO] [492/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:59,857 [    INFO] [493/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:31:59,919 [    INFO] [494/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:31:59,978 [    INFO] [495/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,039 [    INFO] [496/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:00,101 [    INFO] [497/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:00,165 [    INFO] [498/660] derivatives/labels/sub-nyuMouse30/micr/sub-nyuMouse30_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,232 [    INFO] [499/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,294 [    INFO] [500/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:00,359 [    INFO] [501/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:00,420 [    INFO] [502/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:00,484 [    INFO] [503/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,545 [    INFO] [504/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:00,606 [    INFO] [505/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:00,669 [    INFO] [506/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,731 [    INFO] [507/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:00,794 [    INFO] [508/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:00,858 [    INFO] [509/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,921 [    INFO] [510/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:00,983 [    INFO] [511/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:01,044 [    INFO] [512/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:01,103 [    INFO] [513/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,166 [    INFO] [514/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,231 [    INFO] [515/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,293 [    INFO] [516/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:01,358 [    INFO] [517/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,420 [    INFO] [518/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:01,484 [    INFO] [519/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,547 [    INFO] [520/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,610 [    INFO] [521/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:01,676 [    INFO] [522/660] derivatives/labels/sub-nyuMouse14/micr/sub-nyuMouse14_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:01,740 [    INFO] [523/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:01,804 [    INFO] [524/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,867 [    INFO] [525/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:01,929 [    INFO] [526/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:01,993 [    INFO] [527/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:02,054 [    INFO] [528/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:02,116 [    INFO] [529/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:02,180 [    INFO] [530/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:02,246 [    INFO] [531/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:02,309 [    INFO] [532/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:02,374 [    INFO] [533/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:02,440 [    INFO] [534/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:02,506 [    INFO] [535/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:02,570 [    INFO] [536/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:02,633 [    INFO] [537/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:02,696 [    INFO] [538/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:02,758 [    INFO] [539/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:02,821 [    INFO] [540/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:02,885 [    INFO] [541/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:02,945 [    INFO] [542/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:03,003 [    INFO] [543/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:03,064 [    INFO] [544/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,127 [    INFO] [545/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,189 [    INFO] [546/660] derivatives/labels/sub-nyuMouse26/micr/sub-nyuMouse26_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:03,254 [    INFO] [547/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:03,316 [    INFO] [548/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,380 [    INFO] [549/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0011_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:03,442 [    INFO] [550/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:03,505 [    INFO] [551/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,568 [    INFO] [552/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:03,631 [    INFO] [553/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0010_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,695 [    INFO] [554/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:03,757 [    INFO] [555/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0011_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,820 [    INFO] [556/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:03,883 [    INFO] [557/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:03,949 [    INFO] [558/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0010_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:04,011 [    INFO] [559/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:04,073 [    INFO] [560/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,134 [    INFO] [561/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:04,198 [    INFO] [562/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,264 [    INFO] [563/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:04,327 [    INFO] [564/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0011_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:04,392 [    INFO] [565/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:04,453 [    INFO] [566/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:04,517 [    INFO] [567/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,581 [    INFO] [568/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,644 [    INFO] [569/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0010_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,709 [    INFO] [570/660] derivatives/labels/sub-nyuMouse12/micr/sub-nyuMouse12_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:04,776 [    INFO] [571/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:04,841 [    INFO] [572/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,907 [    INFO] [573/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:04,969 [    INFO] [574/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:05,029 [    INFO] [575/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,090 [    INFO] [576/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,151 [    INFO] [577/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,212 [    INFO] [578/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:05,275 [    INFO] [579/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,335 [    INFO] [580/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,395 [    INFO] [581/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,454 [    INFO] [582/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,515 [    INFO] [583/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:05,576 [    INFO] [584/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:05,638 [    INFO] [585/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:05,698 [    INFO] [586/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:05,761 [    INFO] [587/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:05,825 [    INFO] [588/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:05,886 [    INFO] [589/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:05,947 [    INFO] [590/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:06,008 [    INFO] [591/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,069 [    INFO] [592/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:06,130 [    INFO] [593/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,194 [    INFO] [594/660] derivatives/labels/sub-nyuMouse33/micr/sub-nyuMouse33_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,264 [    INFO] [595/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,329 [    INFO] [596/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0007_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,394 [    INFO] [597/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:06,456 [    INFO] [598/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,516 [    INFO] [599/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:06,577 [    INFO] [600/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:06,637 [    INFO] [601/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:06,697 [    INFO] [602/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:06,757 [    INFO] [603/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,820 [    INFO] [604/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:06,879 [    INFO] [605/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:06,941 [    INFO] [606/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:07,002 [    INFO] [607/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:07,065 [    INFO] [608/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,128 [    INFO] [609/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,189 [    INFO] [610/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,250 [    INFO] [611/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:07,313 [    INFO] [612/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:07,378 [    INFO] [613/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,441 [    INFO] [614/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:07,504 [    INFO] [615/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:07,567 [    INFO] [616/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,629 [    INFO] [617/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0007_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:07,692 [    INFO] [618/660] derivatives/labels/sub-nyuMouse10/micr/sub-nyuMouse10_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,754 [    INFO] [619/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:07,817 [    INFO] [620/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,879 [    INFO] [621/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:07,940 [    INFO] [622/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:08,001 [    INFO] [623/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,059 [    INFO] [624/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:08,120 [    INFO] [625/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:08,178 [    INFO] [626/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:08,236 [    INFO] [627/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,293 [    INFO] [628/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,352 [    INFO] [629/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:08,412 [    INFO] [630/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,473 [    INFO] [631/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:08,536 [    INFO] [632/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:08,596 [    INFO] [633/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:08,656 [    INFO] [634/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,717 [    INFO] [635/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,776 [    INFO] [636/660] derivatives/labels/sub-nyuMouse25/micr/sub-nyuMouse25_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:08,854 [    INFO] [637/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0001_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:08,917 [    INFO] [638/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0008_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:08,979 [    INFO] [639/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0006_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:09,040 [    INFO] [640/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:09,102 [    INFO] [641/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0003_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:09,163 [    INFO] [642/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0002_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:09,222 [    INFO] [643/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:09,283 [    INFO] [644/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0008_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:09,342 [    INFO] [645/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:09,403 [    INFO] [646/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0004_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:09,465 [    INFO] [647/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0004_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:09,526 [    INFO] [648/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0006_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:09,587 [    INFO] [649/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0009_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:09,646 [    INFO] [650/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0005_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:09,706 [    INFO] [651/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0009_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:09,765 [    INFO] [652/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0009_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:09,826 [    INFO] [653/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0003_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:09,885 [    INFO] [654/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0005_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:09,949 [    INFO] [655/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0002_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:10,007 [    INFO] [656/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0001_TEM_seg-myelin-manual.png: OK
+2026-12-22 14:32:10,069 [    INFO] [657/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:10,131 [    INFO] [658/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0003_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:10,190 [    INFO] [659/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0008_TEM_seg-axon-manual.png: OK
+2026-12-22 14:32:10,251 [    INFO] [660/660] derivatives/labels/sub-nyuMouse28/micr/sub-nyuMouse28_sample-0002_TEM_seg-axonmyelin-manual.png: OK
+2026-12-22 14:32:10,287 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 3245
+By severity:
+  ERROR: 364
+  HINT: 2221
+  INFO: 660
+By validator:
+  bids-validator-deno: 2584
+  dandi: 661
+By standard:
+  BIDS: 2584
+  DANDI-LAYOUT: 661
+2026-12-22 14:32:10,289 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.31.26Z-3840.log
+2026-12-22 14:32:10,941 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.32.10Z-31880.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
